@@ -1,3 +1,3 @@
-**Welcome to the trn-lang wiki!**
+Open Page Inside The Book.
 
-`it version to publish from https://github.com/123-harvecraft/trunk-lang on development`
+TRN-LANG. Enjoy!
